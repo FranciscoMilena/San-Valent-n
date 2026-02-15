@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    background: white;
+    font-family: 'Georgia', serif;
+    text-align: center;
+}
+
+/* Texto arriba del sobre */
+.instruccion {
+    margin-top: 150px;
+    font-size: 28px;
+    color: #c9184a;
+    animation: latidoTexto 1.5s infinite;
+}
+
+@keyframes latidoTexto {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+/* Sobre */
+#sobre {
+    margin-top: 20px;
+    font-size: 120px;
+    cursor: pointer;
+    animation: flotar 2s infinite ease-in-out;
+}
+
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* Carta */
+#carta {
+    display: none;
+    margin: 60px auto;
+    background: #fff8e7;
+    color: #5a2a27;
+    width: 85%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    animation: aparecer 1s ease forwards;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+h1 {
+    color: #c9184a;
+}
+
+.ramo {
+    font-size: 80px;
+    margin: 10px 0 20px 0;
+}
+
+.mensaje {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.firma {
+    margin-top: 40px;
+    font-style: italic;
+}
+
+/* Rosas cayendo */
+.rosa {
+    position: fixed;
+    top: -10px;
+    font-size: 22px;
+    animation: caer 7s linear infinite;
+}
+
+@keyframes caer {
+    to { transform: translateY(110vh); }
+}
